@@ -1,0 +1,82 @@
+{
+    "sample": "260913-vy5rbabj7v",
+    "status": "reported",
+    "custom": "frontend:d21a6e42-52c3-4cc8-b376-8e328921c753",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "3a0e3316ee14f687b4a117a3ce4957f439d7a2eec69e8c3af564feec6133fd6b_offset-manipulation.sh",
+    "created": "2026-09-13T17:24:50Z",
+    "completed": "2026-09-13T19:52:32Z",
+    "score": 7,
+    "sha256": "43e7fe3a708fa14a69a659c1f5acdf4ab1caec3057b1cd4403b219c90f335191",
+    "tasks": {
+        "260913-vy5rbabj7v-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "3a0e3316ee14f687b4a117a3ce4957f439d7a2eec69e8c3af564feec6133fd6b_offset-manipulation.sh",
+            "backend": "sbx4m72",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 4
+        },
+        "260913-vy5rbabj7v-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "3a0e3316ee14f687b4a117a3ce4957f439d7a2eec69e8c3af564feec6133fd6b_offset-manipulation.sh",
+            "backend": "sbx4m72",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 4
+        },
+        "260913-vy5rbabj7v-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "3a0e3316ee14f687b4a117a3ce4957f439d7a2eec69e8c3af564feec6133fd6b_offset-manipulation.sh",
+            "backend": "sbx4m73",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 4
+        },
+        "260913-vy5rbabj7v-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "3a0e3316ee14f687b4a117a3ce4957f439d7a2eec69e8c3af564feec6133fd6b_offset-manipulation.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 4
+        },
+        "260913-vy5rbabj7v-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

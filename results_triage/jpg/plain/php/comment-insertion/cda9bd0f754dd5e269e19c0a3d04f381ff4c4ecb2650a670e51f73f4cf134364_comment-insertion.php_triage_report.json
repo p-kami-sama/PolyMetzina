@@ -1,0 +1,22 @@
+{
+    "sample": "260913-q9d1hszsc1",
+    "status": "reported",
+    "custom": "frontend:7e72cc75-5d3b-4313-be88-2455ef583948",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "cda9bd0f754dd5e269e19c0a3d04f381ff4c4ecb2650a670e51f73f4cf134364_comment-insertion.php",
+    "created": "2026-09-13T13:57:19Z",
+    "completed": "2026-09-13T13:57:19Z",
+    "score": 1,
+    "sha256": "3983ac6528b24d6a24b5a87ec7131ff5db335471055cd8e3c38610dc400a8c6a",
+    "tasks": {
+        "260913-q9d1hszsc1-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

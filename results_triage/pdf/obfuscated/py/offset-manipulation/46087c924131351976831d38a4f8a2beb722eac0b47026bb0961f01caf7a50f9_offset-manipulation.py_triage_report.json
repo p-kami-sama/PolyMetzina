@@ -1,0 +1,58 @@
+{
+    "sample": "260913-tw7x8astdy",
+    "status": "reported",
+    "custom": "frontend:eda4e187-1922-4f58-aa7c-2bdfe64f90fd",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "46087c924131351976831d38a4f8a2beb722eac0b47026bb0961f01caf7a50f9_offset-manipulation.py",
+    "created": "2026-09-13T16:25:32Z",
+    "completed": "2026-09-13T19:07:50Z",
+    "score": 5,
+    "sha256": "79d486e7583c0228732dfae540d0403efac382b1fc45923e8d315caf012af184",
+    "tasks": {
+        "260913-tw7x8astdy-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "adware",
+                "discovery",
+                "spyware"
+            ],
+            "score": 3,
+            "target": "46087c924131351976831d38a4f8a2beb722eac0b47026bb0961f01caf7a50f9_offset-manipulation.pdf",
+            "backend": "sbx4m73",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 7
+        },
+        "260913-tw7x8astdy-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "adware",
+                "discovery",
+                "spyware"
+            ],
+            "score": 3,
+            "target": "46087c924131351976831d38a4f8a2beb722eac0b47026bb0961f01caf7a50f9_offset-manipulation.pdf",
+            "backend": "sbx4m173",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 6
+        },
+        "260913-tw7x8astdy-static1": {
+            "kind": "static",
+            "status": "reported",
+            "tags": [
+                "pdf"
+            ],
+            "score": 5,
+            "sigs": 1
+        }
+    }
+}

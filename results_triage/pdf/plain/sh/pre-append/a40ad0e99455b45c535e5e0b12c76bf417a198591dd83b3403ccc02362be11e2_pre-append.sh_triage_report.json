@@ -1,0 +1,66 @@
+{
+    "sample": "260913-r58vrsyamg",
+    "status": "reported",
+    "custom": "frontend:ce3a6d61-271f-4101-871a-18ce4a7d6e50",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "a40ad0e99455b45c535e5e0b12c76bf417a198591dd83b3403ccc02362be11e2_pre-append.sh",
+    "created": "2026-09-13T14:47:43Z",
+    "completed": "2026-09-13T17:27:38Z",
+    "score": 7,
+    "sha256": "f851074ffa4deae594a670fe8ad1c0a208928a15c347c7d2951cb805e7b4fed3",
+    "tasks": {
+        "260913-r58vrsyamg-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion"
+            ],
+            "score": 7,
+            "target": "a40ad0e99455b45c535e5e0b12c76bf417a198591dd83b3403ccc02362be11e2_pre-append.sh",
+            "backend": "sbx4m60",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 1
+        },
+        "260913-r58vrsyamg-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "score": 1,
+            "target": "a40ad0e99455b45c535e5e0b12c76bf417a198591dd83b3403ccc02362be11e2_pre-append.sh",
+            "backend": "sbx4m73",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150
+        },
+        "260913-r58vrsyamg-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "score": 1,
+            "target": "a40ad0e99455b45c535e5e0b12c76bf417a198591dd83b3403ccc02362be11e2_pre-append.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150
+        },
+        "260913-r58vrsyamg-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "score": 1,
+            "target": "a40ad0e99455b45c535e5e0b12c76bf417a198591dd83b3403ccc02362be11e2_pre-append.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150
+        },
+        "260913-r58vrsyamg-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

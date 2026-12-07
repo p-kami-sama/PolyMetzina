@@ -1,0 +1,22 @@
+{
+    "sample": "260914-mlxwyaybmd",
+    "status": "reported",
+    "custom": "frontend:705340af-6127-4df3-b46c-fec33bcd6c3e",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "08942edfe28a71e865b39a39f0c869745155fe1e2b51f9877a89e1bb269d67c4_offset-manipulation.php",
+    "created": "2026-09-14T10:33:46Z",
+    "completed": "2026-09-14T10:33:47Z",
+    "score": 1,
+    "sha256": "a5cc6cf5287833e58e5889eef1fd6232b46bfb2cea317f164d0b5200f52d0163",
+    "tasks": {
+        "260914-mlxwyaybmd-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

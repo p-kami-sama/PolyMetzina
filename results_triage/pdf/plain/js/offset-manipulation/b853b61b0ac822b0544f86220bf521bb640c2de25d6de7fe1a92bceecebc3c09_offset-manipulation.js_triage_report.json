@@ -1,0 +1,68 @@
+{
+    "sample": "260913-rkndbszvft",
+    "status": "reported",
+    "custom": "frontend:e07da105-f6e4-4e62-b626-c904f3b427ce",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "b853b61b0ac822b0544f86220bf521bb640c2de25d6de7fe1a92bceecebc3c09_offset-manipulation.js",
+    "created": "2026-09-13T14:15:15Z",
+    "completed": "2026-09-13T17:07:11Z",
+    "score": 10,
+    "sha256": "766abd17d64439282157f98cffd5b5e694a2cd4863dd216295c2bba74cf5dc3c",
+    "tasks": {
+        "260913-rkndbszvft-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "collection",
+                "discovery",
+                "execution",
+                "family:agenttesla",
+                "keylogger",
+                "spyware",
+                "stealer",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "b853b61b0ac822b0544f86220bf521bb640c2de25d6de7fe1a92bceecebc3c09_offset-manipulation.js",
+            "backend": "sbx4m60",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 12
+        },
+        "260913-rkndbszvft-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "collection",
+                "discovery",
+                "execution",
+                "family:agenttesla",
+                "keylogger",
+                "spyware",
+                "stealer",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "b853b61b0ac822b0544f86220bf521bb640c2de25d6de7fe1a92bceecebc3c09_offset-manipulation.js",
+            "backend": "sbx4m175",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 11
+        },
+        "260913-rkndbszvft-static1": {
+            "kind": "static",
+            "status": "reported",
+            "tags": [
+                "pdf"
+            ],
+            "score": 5,
+            "sigs": 1
+        }
+    }
+}

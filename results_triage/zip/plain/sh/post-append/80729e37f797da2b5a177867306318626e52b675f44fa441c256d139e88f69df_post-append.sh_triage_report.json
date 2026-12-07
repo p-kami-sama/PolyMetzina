@@ -1,0 +1,88 @@
+{
+    "sample": "260913-vg6maasxex",
+    "status": "reported",
+    "custom": "frontend:0657e21a-c456-43de-8343-9bff055b8b80",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_post-append.sh",
+    "created": "2026-09-13T16:58:40Z",
+    "completed": "2026-09-13T19:33:41Z",
+    "score": 8,
+    "sha256": "0ed8dc60d427fda617c5d9be4d65c29468512493efe4eab2c4a34a0deab160f5",
+    "tasks": {
+        "260913-vg6maasxex-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "discovery",
+                "persistence",
+                "privilege_escalation"
+            ],
+            "score": 6,
+            "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_post-append.sh",
+            "backend": "sbx4m61",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 6
+        },
+        "260913-vg6maasxex-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "antivm",
+                "backdoor",
+                "defense_evasion",
+                "discovery",
+                "hacktool",
+                "persistence",
+                "privilege_escalation",
+                "proxy",
+                "tunnel"
+            ],
+            "score": 8,
+            "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_post-append.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 10
+        },
+        "260913-vg6maasxex-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "discovery"
+            ],
+            "score": 6,
+            "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_post-append.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 5
+        },
+        "260913-vg6maasxex-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "discovery"
+            ],
+            "score": 6,
+            "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_post-append.sh",
+            "backend": "sbx4m72",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 5
+        },
+        "260913-vg6maasxex-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

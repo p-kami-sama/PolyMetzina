@@ -1,0 +1,51 @@
+{
+    "sample": "260913-m8w8xswcnh",
+    "status": "reported",
+    "custom": "frontend:624ba23e-c468-4934-890d-c7b550164b28",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "0794add65a271388acc6ab87a0dc2fe47373b40921f22dec12c02f74fbe6b154_offset-manipulation.js",
+    "created": "2026-09-13T11:08:41Z",
+    "completed": "2026-09-13T14:38:30Z",
+    "score": 5,
+    "sha256": "83a420178e84b65e08036986bab84dbba6641e8050a6dde3553b8fa0699e5c87",
+    "tasks": {
+        "260913-m8w8xswcnh-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "execution"
+            ],
+            "score": 3,
+            "target": "0794add65a271388acc6ab87a0dc2fe47373b40921f22dec12c02f74fbe6b154_offset-manipulation.js",
+            "backend": "sbx4m73",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 1
+        },
+        "260913-m8w8xswcnh-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "execution"
+            ],
+            "score": 3,
+            "target": "0794add65a271388acc6ab87a0dc2fe47373b40921f22dec12c02f74fbe6b154_offset-manipulation.js",
+            "backend": "sbx4m74",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 1
+        },
+        "260913-m8w8xswcnh-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 5,
+            "sigs": 1
+        }
+    }
+}

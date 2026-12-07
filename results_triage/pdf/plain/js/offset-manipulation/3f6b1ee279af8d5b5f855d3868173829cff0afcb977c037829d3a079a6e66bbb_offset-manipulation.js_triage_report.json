@@ -1,0 +1,66 @@
+{
+    "sample": "260913-rka31agn7x",
+    "status": "reported",
+    "custom": "frontend:d9b7506e-a56d-4698-bf0d-2ea01faa9094",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "3f6b1ee279af8d5b5f855d3868173829cff0afcb977c037829d3a079a6e66bbb_offset-manipulation.js",
+    "created": "2026-09-13T14:14:38Z",
+    "completed": "2026-09-13T17:07:55Z",
+    "score": 10,
+    "sha256": "3eb3422961a3c2932f16ce0446f11953b25ceadb94ded2493dd81e4833c5a084",
+    "tasks": {
+        "260913-rka31agn7x-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "collection",
+                "defense_evasion",
+                "discovery",
+                "execution",
+                "family:agenttesla",
+                "keylogger",
+                "spyware",
+                "stealer",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "3f6b1ee279af8d5b5f855d3868173829cff0afcb977c037829d3a079a6e66bbb_offset-manipulation.js",
+            "backend": "sbx4m64",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 14
+        },
+        "260913-rka31agn7x-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "collection",
+                "defense_evasion",
+                "discovery",
+                "execution",
+                "family:agenttesla",
+                "keylogger",
+                "spyware",
+                "stealer",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "3f6b1ee279af8d5b5f855d3868173829cff0afcb977c037829d3a079a6e66bbb_offset-manipulation.js",
+            "backend": "sbx4m173",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 13
+        },
+        "260913-rka31agn7x-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

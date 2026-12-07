@@ -1,0 +1,87 @@
+{
+    "sample": "260913-vxf2kas1bv",
+    "status": "reported",
+    "custom": "frontend:c8f0db06-de9d-458a-8e51-d4a1f3caaaa2",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "1b52d27482ab140ea372e8ce644585013d1b9c5618b1d7880c164549eb15f18c_offset-manipulation.sh",
+    "created": "2026-09-13T17:21:54Z",
+    "completed": "2026-09-13T19:50:58Z",
+    "score": 7,
+    "sha256": "9320a36157cb8514e78779622f6d22cecee5435fb288a9e190df703a82a89b26",
+    "tasks": {
+        "260913-vxf2kas1bv-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "credential_access",
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "1b52d27482ab140ea372e8ce644585013d1b9c5618b1d7880c164549eb15f18c_offset-manipulation.sh",
+            "backend": "sbx4m60",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 8
+        },
+        "260913-vxf2kas1bv-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "antivm",
+                "credential_access",
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "1b52d27482ab140ea372e8ce644585013d1b9c5618b1d7880c164549eb15f18c_offset-manipulation.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 9
+        },
+        "260913-vxf2kas1bv-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "credential_access",
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "1b52d27482ab140ea372e8ce644585013d1b9c5618b1d7880c164549eb15f18c_offset-manipulation.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 8
+        },
+        "260913-vxf2kas1bv-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "credential_access",
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "1b52d27482ab140ea372e8ce644585013d1b9c5618b1d7880c164549eb15f18c_offset-manipulation.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 8
+        },
+        "260913-vxf2kas1bv-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

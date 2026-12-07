@@ -1,0 +1,22 @@
+{
+    "sample": "260913-pfx1vsywbs",
+    "status": "reported",
+    "custom": "frontend:a1e3d010-921c-4c13-b3ce-fa4b7617ff27",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "04869d7a12e62739665dbbdeb5284ebda8a61ed0dc186476a5781ccc4ad27d21_post-append.php",
+    "created": "2026-09-13T12:16:53Z",
+    "completed": "2026-09-13T12:16:54Z",
+    "score": 1,
+    "sha256": "93db24892910f85c2239e90aa744856a92d4daf257ba1dbfdb5f2208adaab451",
+    "tasks": {
+        "260913-pfx1vsywbs-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

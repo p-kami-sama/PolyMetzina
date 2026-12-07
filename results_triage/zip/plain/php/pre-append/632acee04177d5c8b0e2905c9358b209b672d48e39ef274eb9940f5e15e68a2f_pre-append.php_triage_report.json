@@ -1,0 +1,22 @@
+{
+    "sample": "260914-my78faydnb",
+    "status": "reported",
+    "custom": "frontend:576ccdff-7dbc-4cbb-be82-a4bf551f2aff",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "632acee04177d5c8b0e2905c9358b209b672d48e39ef274eb9940f5e15e68a2f_pre-append.php",
+    "created": "2026-09-14T10:53:30Z",
+    "completed": "2026-09-14T10:53:30Z",
+    "score": 1,
+    "sha256": "d4da787385c4b439808886ba27d6ee96c0ec8ce42db7e086858361da2e08020f",
+    "tasks": {
+        "260914-my78faydnb-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

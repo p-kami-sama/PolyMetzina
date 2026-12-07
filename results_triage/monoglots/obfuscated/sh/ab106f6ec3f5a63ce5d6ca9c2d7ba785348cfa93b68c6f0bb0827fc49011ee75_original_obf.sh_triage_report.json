@@ -1,0 +1,82 @@
+{
+    "sample": "260913-w8r4mscl4t",
+    "status": "reported",
+    "custom": "frontend:289786e0-c22c-48c8-9bc1-11e3aa983f79",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "ab106f6ec3f5a63ce5d6ca9c2d7ba785348cfa93b68c6f0bb0827fc49011ee75_original_obf.sh",
+    "created": "2026-09-13T18:35:51Z",
+    "completed": "2026-09-13T20:20:39Z",
+    "score": 7,
+    "sha256": "26dd67acbf65f43e2c7b92093cc79a85f24239f40cecc873cd3ee4c12bab6efb",
+    "tasks": {
+        "260913-w8r4mscl4t-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion"
+            ],
+            "score": 7,
+            "target": "ab106f6ec3f5a63ce5d6ca9c2d7ba785348cfa93b68c6f0bb0827fc49011ee75_original_obf.sh",
+            "backend": "sbx4m60",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 4
+        },
+        "260913-w8r4mscl4t-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "antivm",
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "ab106f6ec3f5a63ce5d6ca9c2d7ba785348cfa93b68c6f0bb0827fc49011ee75_original_obf.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 6
+        },
+        "260913-w8r4mscl4t-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "ab106f6ec3f5a63ce5d6ca9c2d7ba785348cfa93b68c6f0bb0827fc49011ee75_original_obf.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 4
+        },
+        "260913-w8r4mscl4t-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "ab106f6ec3f5a63ce5d6ca9c2d7ba785348cfa93b68c6f0bb0827fc49011ee75_original_obf.sh",
+            "backend": "sbx4m72",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 5
+        },
+        "260913-w8r4mscl4t-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

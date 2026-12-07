@@ -1,0 +1,91 @@
+{
+    "sample": "260913-v7fhsatsf1",
+    "status": "reported",
+    "custom": "frontend:bce5d4f3-8063-46bd-b8b7-115298443e43",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "a741e3152b6363815bf47343189b75609f413b6409232c3a9bc00fec95b12dec_pre-append.sh",
+    "created": "2026-09-13T17:37:36Z",
+    "completed": "2026-09-13T20:00:00Z",
+    "score": 10,
+    "sha256": "22a1193d9350f4291086da9564d01b0f8fef37621313a25b7a6572a73dec1d9a",
+    "tasks": {
+        "260913-v7fhsatsf1-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "antivm",
+                "defense_evasion",
+                "discovery",
+                "family:xmrig_linux",
+                "miner"
+            ],
+            "score": 10,
+            "target": "a741e3152b6363815bf47343189b75609f413b6409232c3a9bc00fec95b12dec_pre-append.sh",
+            "backend": "sbx4m60",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 13
+        },
+        "260913-v7fhsatsf1-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "family:xmrig",
+                "miner"
+            ],
+            "score": 10,
+            "target": "a741e3152b6363815bf47343189b75609f413b6409232c3a9bc00fec95b12dec_pre-append.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 9
+        },
+        "260913-v7fhsatsf1-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "family:xmrig",
+                "miner"
+            ],
+            "score": 10,
+            "target": "a741e3152b6363815bf47343189b75609f413b6409232c3a9bc00fec95b12dec_pre-append.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 9
+        },
+        "260913-v7fhsatsf1-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "family:xmrig",
+                "miner"
+            ],
+            "score": 10,
+            "target": "a741e3152b6363815bf47343189b75609f413b6409232c3a9bc00fec95b12dec_pre-append.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 9
+        },
+        "260913-v7fhsatsf1-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

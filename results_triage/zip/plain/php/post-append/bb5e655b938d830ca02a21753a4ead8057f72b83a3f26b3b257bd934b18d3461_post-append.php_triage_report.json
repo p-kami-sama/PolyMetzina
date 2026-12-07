@@ -1,0 +1,22 @@
+{
+    "sample": "260914-mwrsnsydjb",
+    "status": "reported",
+    "custom": "frontend:93096264-e539-4e0f-837c-f1151a7d7cf4",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "bb5e655b938d830ca02a21753a4ead8057f72b83a3f26b3b257bd934b18d3461_post-append.php",
+    "created": "2026-09-14T10:49:13Z",
+    "completed": "2026-09-14T10:49:14Z",
+    "score": 1,
+    "sha256": "cedecfa49ba824d67cb6f0ace8c896c03c9d28ecf8deca5dafe84a012f8c3268",
+    "tasks": {
+        "260914-mwrsnsydjb-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "sample": "260913-wz8p2abr3t",
+    "status": "reported",
+    "custom": "frontend:d3bc6096-3d7f-45af-85de-b6c3dfc4214f",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "f3d173ab5408029e92906b8a71474a6f32722d09a89a53b977b5c40ac6e8805c_original_obf.py",
+    "created": "2026-09-13T18:22:40Z",
+    "completed": "2026-09-13T20:06:04Z",
+    "score": 3,
+    "sha256": "8fe326e23b6bbb06f5a8eefbe5d76c03182067d4a8a6df6b4c38a91dd0ef51b0",
+    "tasks": {
+        "260913-wz8p2abr3t-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "execution"
+            ],
+            "score": 3,
+            "target": "f3d173ab5408029e92906b8a71474a6f32722d09a89a53b977b5c40ac6e8805c_original_obf.py",
+            "backend": "sbx4m62",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 4
+        },
+        "260913-wz8p2abr3t-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "execution"
+            ],
+            "score": 3,
+            "target": "f3d173ab5408029e92906b8a71474a6f32722d09a89a53b977b5c40ac6e8805c_original_obf.py",
+            "backend": "sbx4m63",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 4
+        },
+        "260913-wz8p2abr3t-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

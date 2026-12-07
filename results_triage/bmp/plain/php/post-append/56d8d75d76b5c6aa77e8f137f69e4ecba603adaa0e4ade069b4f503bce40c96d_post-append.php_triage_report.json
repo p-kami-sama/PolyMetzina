@@ -1,0 +1,22 @@
+{
+    "sample": "260913-pgp2msywes",
+    "status": "reported",
+    "custom": "frontend:2dd12e19-c020-42bf-b0fa-14680d9d5d2a",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "56d8d75d76b5c6aa77e8f137f69e4ecba603adaa0e4ade069b4f503bce40c96d_post-append.php",
+    "created": "2026-09-13T12:18:15Z",
+    "completed": "2026-09-13T12:18:15Z",
+    "score": 1,
+    "sha256": "482f7a0e6f04981bde93c2a8e919e7dcd0f80640f42f1f3cddf61ce3e4039fa7",
+    "tasks": {
+        "260913-pgp2msywes-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

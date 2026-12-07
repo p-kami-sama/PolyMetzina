@@ -1,0 +1,22 @@
+{
+    "sample": "260914-m3dvdswzft",
+    "status": "reported",
+    "custom": "frontend:d240a89c-e1bd-407d-8338-e934ecc6816b",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "04869d7a12e62739665dbbdeb5284ebda8a61ed0dc186476a5781ccc4ad27d21_pre-append.php",
+    "created": "2026-09-14T10:59:03Z",
+    "completed": "2026-09-14T10:59:03Z",
+    "score": 1,
+    "sha256": "0a16f2cb11f365f505771640554ff43b9ffe4a0e675e161027b57ba454466e1f",
+    "tasks": {
+        "260914-m3dvdswzft-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

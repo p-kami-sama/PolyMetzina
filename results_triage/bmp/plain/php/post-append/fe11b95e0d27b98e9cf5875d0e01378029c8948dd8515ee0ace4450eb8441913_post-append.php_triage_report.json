@@ -1,0 +1,22 @@
+{
+    "sample": "260913-pcnysawgqb",
+    "status": "reported",
+    "custom": "frontend:c19da50f-56bf-4660-b205-351e5b80a46e",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "fe11b95e0d27b98e9cf5875d0e01378029c8948dd8515ee0ace4450eb8441913_post-append.php",
+    "created": "2026-09-13T12:11:12Z",
+    "completed": "2026-09-13T12:11:13Z",
+    "score": 1,
+    "sha256": "2369dad8b75ecad34a3b61deda69ab42a25f72fa9491dbcfe8b7a6a8bfba1879",
+    "tasks": {
+        "260913-pcnysawgqb-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

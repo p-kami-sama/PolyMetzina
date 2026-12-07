@@ -1,0 +1,90 @@
+{
+    "sample": "260913-vjeatasxgx",
+    "status": "reported",
+    "custom": "frontend:64f13a1a-bd3c-498b-b21b-8924a496bf8e",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "a741e3152b6363815bf47343189b75609f413b6409232c3a9bc00fec95b12dec_post-append.sh",
+    "created": "2026-09-13T17:00:50Z",
+    "completed": "2026-09-13T19:35:31Z",
+    "score": 10,
+    "sha256": "0005039424eaf3f2178f90b29e34ca34e2ed616b84cc9c6d1545a1f18fe10a68",
+    "tasks": {
+        "260913-vjeatasxgx-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "antivm",
+                "discovery",
+                "family:xmrig_linux",
+                "miner"
+            ],
+            "score": 10,
+            "target": "a741e3152b6363815bf47343189b75609f413b6409232c3a9bc00fec95b12dec_post-append.sh",
+            "backend": "sbx4m60",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 11
+        },
+        "260913-vjeatasxgx-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "family:xmrig",
+                "miner"
+            ],
+            "score": 10,
+            "target": "a741e3152b6363815bf47343189b75609f413b6409232c3a9bc00fec95b12dec_post-append.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 8
+        },
+        "260913-vjeatasxgx-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "family:xmrig",
+                "miner"
+            ],
+            "score": 10,
+            "target": "a741e3152b6363815bf47343189b75609f413b6409232c3a9bc00fec95b12dec_post-append.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 8
+        },
+        "260913-vjeatasxgx-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "family:xmrig",
+                "miner"
+            ],
+            "score": 10,
+            "target": "a741e3152b6363815bf47343189b75609f413b6409232c3a9bc00fec95b12dec_post-append.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 8
+        },
+        "260913-vjeatasxgx-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

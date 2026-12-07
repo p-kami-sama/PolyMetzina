@@ -1,0 +1,66 @@
+{
+    "sample": "260913-vtyr7sszdw",
+    "status": "reported",
+    "custom": "frontend:7cb88b4c-30a7-4909-a377-7ba0dfc9e033",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_comment-insertion.sh",
+    "created": "2026-09-13T17:17:31Z",
+    "completed": "2026-09-13T19:47:52Z",
+    "score": 3,
+    "sha256": "63687e065e975e06ac2a474d86b4cd1c7b12f413bf2e8de1adcf59732bb1a365",
+    "tasks": {
+        "260913-vtyr7sszdw-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "score": 3,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_comment-insertion.sh",
+            "backend": "sbx4m61",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 1
+        },
+        "260913-vtyr7sszdw-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "score": 3,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_comment-insertion.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 1
+        },
+        "260913-vtyr7sszdw-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "score": 3,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_comment-insertion.sh",
+            "backend": "sbx4m72",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 1
+        },
+        "260913-vtyr7sszdw-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "score": 3,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_comment-insertion.sh",
+            "backend": "sbx4m72",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 1
+        },
+        "260913-vtyr7sszdw-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

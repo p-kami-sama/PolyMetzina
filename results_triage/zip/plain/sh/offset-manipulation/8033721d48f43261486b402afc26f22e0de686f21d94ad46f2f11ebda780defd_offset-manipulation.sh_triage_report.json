@@ -1,0 +1,78 @@
+{
+    "sample": "260913-val93azflg",
+    "status": "reported",
+    "custom": "frontend:8b0b3f74-e24f-4254-9c3b-5b4ffed9a556",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "8033721d48f43261486b402afc26f22e0de686f21d94ad46f2f11ebda780defd_offset-manipulation.sh",
+    "created": "2026-09-13T16:47:14Z",
+    "completed": "2026-09-13T19:24:07Z",
+    "score": 3,
+    "sha256": "533f1f84fc96ca7d7425c21b6059b4bbdd0bf55f4db9406ae8f0f9b03dbe28d7",
+    "tasks": {
+        "260913-val93azflg-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "discovery"
+            ],
+            "score": 3,
+            "target": "8033721d48f43261486b402afc26f22e0de686f21d94ad46f2f11ebda780defd_offset-manipulation.sh",
+            "backend": "sbx4m60",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 3
+        },
+        "260913-val93azflg-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "discovery"
+            ],
+            "score": 3,
+            "target": "8033721d48f43261486b402afc26f22e0de686f21d94ad46f2f11ebda780defd_offset-manipulation.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 3
+        },
+        "260913-val93azflg-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "discovery"
+            ],
+            "score": 3,
+            "target": "8033721d48f43261486b402afc26f22e0de686f21d94ad46f2f11ebda780defd_offset-manipulation.sh",
+            "backend": "sbx4m72",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 3
+        },
+        "260913-val93azflg-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "discovery"
+            ],
+            "score": 3,
+            "target": "8033721d48f43261486b402afc26f22e0de686f21d94ad46f2f11ebda780defd_offset-manipulation.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 3
+        },
+        "260913-val93azflg-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

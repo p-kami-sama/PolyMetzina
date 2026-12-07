@@ -1,0 +1,64 @@
+{
+    "sample": "260913-rwd9sszxgx",
+    "status": "reported",
+    "custom": "frontend:f939a89e-6afc-410b-bdc4-6bfc996178db",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "b853b61b0ac822b0544f86220bf521bb640c2de25d6de7fe1a92bceecebc3c09_pre-append.js",
+    "created": "2026-09-13T14:32:17Z",
+    "completed": "2026-09-13T17:14:38Z",
+    "score": 10,
+    "sha256": "768e0193ff41ca589147e789e7a5909b73f68350f2d19b7a82cfee3ea65643ca",
+    "tasks": {
+        "260913-rwd9sszxgx-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "collection",
+                "discovery",
+                "execution",
+                "family:agenttesla",
+                "keylogger",
+                "spyware",
+                "stealer",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "b853b61b0ac822b0544f86220bf521bb640c2de25d6de7fe1a92bceecebc3c09_pre-append.js",
+            "backend": "sbx4m74",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 12
+        },
+        "260913-rwd9sszxgx-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "collection",
+                "discovery",
+                "execution",
+                "family:agenttesla",
+                "keylogger",
+                "spyware",
+                "stealer",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "b853b61b0ac822b0544f86220bf521bb640c2de25d6de7fe1a92bceecebc3c09_pre-append.js",
+            "backend": "sbx4m175",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 11
+        },
+        "260913-rwd9sszxgx-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

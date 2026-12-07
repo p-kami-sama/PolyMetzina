@@ -1,0 +1,66 @@
+{
+    "sample": "260913-rqtsaszwet",
+    "status": "reported",
+    "custom": "frontend:0699cd28-bd3a-4207-b0c8-d95629fbd328",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "6943d98c9665944bf66f10971f149e34297c005dcfc6cef83c25d7a9163218a8_post-append.js",
+    "created": "2026-09-13T14:24:17Z",
+    "completed": "2026-09-13T17:11:48Z",
+    "score": 10,
+    "sha256": "4e259a106cbeb08b77afb5badad61637a0f9452345b73bb073e8ce656749f087",
+    "tasks": {
+        "260913-rqtsaszwet-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "collection",
+                "defense_evasion",
+                "discovery",
+                "execution",
+                "family:agenttesla",
+                "keylogger",
+                "spyware",
+                "stealer",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "6943d98c9665944bf66f10971f149e34297c005dcfc6cef83c25d7a9163218a8_post-append.js",
+            "backend": "sbx4m75",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 14
+        },
+        "260913-rqtsaszwet-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "collection",
+                "defense_evasion",
+                "discovery",
+                "execution",
+                "family:agenttesla",
+                "keylogger",
+                "spyware",
+                "stealer",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "6943d98c9665944bf66f10971f149e34297c005dcfc6cef83c25d7a9163218a8_post-append.js",
+            "backend": "sbx4m183",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 13
+        },
+        "260913-rqtsaszwet-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

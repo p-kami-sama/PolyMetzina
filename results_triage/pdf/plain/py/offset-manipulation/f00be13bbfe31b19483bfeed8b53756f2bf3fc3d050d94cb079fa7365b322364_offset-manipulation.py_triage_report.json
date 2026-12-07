@@ -1,0 +1,60 @@
+{
+    "sample": "260913-smpvlsydlg",
+    "status": "reported",
+    "custom": "frontend:735ce3ff-790f-4083-b8e2-675c142a2cd3",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "f00be13bbfe31b19483bfeed8b53756f2bf3fc3d050d94cb079fa7365b322364_offset-manipulation.py",
+    "created": "2026-09-13T15:14:45Z",
+    "completed": "2026-09-13T17:48:19Z",
+    "score": 10,
+    "sha256": "7bacf9124a5e7567eadbdada657069b23c198be93b71e69b0cc713edfd31c27d",
+    "tasks": {
+        "260913-smpvlsydlg-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "adware",
+                "discovery",
+                "spyware"
+            ],
+            "score": 3,
+            "target": "f00be13bbfe31b19483bfeed8b53756f2bf3fc3d050d94cb079fa7365b322364_offset-manipulation.pdf",
+            "backend": "sbx4m61",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 6
+        },
+        "260913-smpvlsydlg-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "adware",
+                "discovery",
+                "spyware"
+            ],
+            "score": 3,
+            "target": "f00be13bbfe31b19483bfeed8b53756f2bf3fc3d050d94cb079fa7365b322364_offset-manipulation.pdf",
+            "backend": "sbx4m175",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 7
+        },
+        "260913-smpvlsydlg-static1": {
+            "kind": "static",
+            "status": "reported",
+            "tags": [
+                "pdf",
+                "stealer",
+                "family:braodo"
+            ],
+            "score": 10,
+            "sigs": 3
+        }
+    }
+}

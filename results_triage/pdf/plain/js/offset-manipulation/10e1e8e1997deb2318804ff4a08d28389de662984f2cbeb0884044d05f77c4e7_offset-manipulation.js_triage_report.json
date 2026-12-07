@@ -1,0 +1,60 @@
+{
+    "sample": "260913-rjp6jagn51",
+    "status": "reported",
+    "custom": "frontend:8d4cc18f-3b8e-4b82-8f36-31a40ba4b3d1",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "10e1e8e1997deb2318804ff4a08d28389de662984f2cbeb0884044d05f77c4e7_offset-manipulation.js",
+    "created": "2026-09-13T14:13:36Z",
+    "completed": "2026-09-13T17:07:41Z",
+    "score": 10,
+    "sha256": "0690106b6b95e0490e0ecf68f014d9e9f19396b5c59dd40067d399935756cd06",
+    "tasks": {
+        "260913-rjp6jagn51-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "discovery",
+                "execution",
+                "family:donutloader",
+                "loader"
+            ],
+            "score": 10,
+            "target": "10e1e8e1997deb2318804ff4a08d28389de662984f2cbeb0884044d05f77c4e7_offset-manipulation.js",
+            "backend": "sbx4m64",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 11
+        },
+        "260913-rjp6jagn51-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "discovery",
+                "execution",
+                "family:donutloader",
+                "loader"
+            ],
+            "score": 10,
+            "target": "10e1e8e1997deb2318804ff4a08d28389de662984f2cbeb0884044d05f77c4e7_offset-manipulation.js",
+            "backend": "sbx4m173",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 11
+        },
+        "260913-rjp6jagn51-static1": {
+            "kind": "static",
+            "status": "reported",
+            "tags": [
+                "pdf"
+            ],
+            "score": 5,
+            "sigs": 1
+        }
+    }
+}

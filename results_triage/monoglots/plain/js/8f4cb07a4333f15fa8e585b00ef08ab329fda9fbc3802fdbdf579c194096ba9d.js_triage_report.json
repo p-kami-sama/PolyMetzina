@@ -1,0 +1,56 @@
+{
+    "sample": "260913-ww48fatxas",
+    "status": "reported",
+    "custom": "frontend:9bbcaf11-9308-4a40-bb10-e5a5e9d09719",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "8f4cb07a4333f15fa8e585b00ef08ab329fda9fbc3802fdbdf579c194096ba9d.js",
+    "created": "2026-09-13T18:17:14Z",
+    "completed": "2026-09-13T20:00:09Z",
+    "score": 10,
+    "sha256": "8f4cb07a4333f15fa8e585b00ef08ab329fda9fbc3802fdbdf579c194096ba9d",
+    "tasks": {
+        "260913-ww48fatxas-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "botnet:remotehost",
+                "execution",
+                "family:remcos",
+                "rat"
+            ],
+            "score": 10,
+            "target": "8f4cb07a4333f15fa8e585b00ef08ab329fda9fbc3802fdbdf579c194096ba9d.js",
+            "backend": "sbx4m75",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 9
+        },
+        "260913-ww48fatxas-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "botnet:remotehost",
+                "execution",
+                "family:remcos",
+                "rat"
+            ],
+            "score": 10,
+            "target": "8f4cb07a4333f15fa8e585b00ef08ab329fda9fbc3802fdbdf579c194096ba9d.js",
+            "backend": "sbx4m183",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 9
+        },
+        "260913-ww48fatxas-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "sample": "260913-pflylayvh1",
+    "status": "reported",
+    "custom": "frontend:81f93cb9-f548-494e-8054-b7744a4dbf84",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "662a4c450a73dd45622856fb0f44cbbeab101a326b89aedbd07ec41c08a5f73b_post-append.php",
+    "created": "2026-09-13T12:16:20Z",
+    "completed": "2026-09-13T12:16:20Z",
+    "score": 1,
+    "sha256": "4637975fccd2bc6dfea88c2c6ce5d32854d4764261452945c3cc0f0ed4aed4a2",
+    "tasks": {
+        "260913-pflylayvh1-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

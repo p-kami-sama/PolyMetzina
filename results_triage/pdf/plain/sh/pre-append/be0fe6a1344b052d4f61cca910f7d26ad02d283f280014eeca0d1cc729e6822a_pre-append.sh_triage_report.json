@@ -1,0 +1,95 @@
+{
+    "sample": "260913-r6t31ahk2z",
+    "status": "reported",
+    "custom": "frontend:45482524-fa97-49ed-b04d-4cf84411e5af",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "be0fe6a1344b052d4f61cca910f7d26ad02d283f280014eeca0d1cc729e6822a_pre-append.sh",
+    "created": "2026-09-13T14:48:46Z",
+    "completed": "2026-09-13T17:28:17Z",
+    "score": 10,
+    "sha256": "fc4970922807c5b0b289c3724e35af28bc63249d7abdc03ca7cb083f261743a8",
+    "tasks": {
+        "260913-r6t31ahk2z-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "execution",
+                "family:xmrig_linux",
+                "miner",
+                "persistence",
+                "privilege_escalation",
+                "rootkit"
+            ],
+            "score": 10,
+            "target": "be0fe6a1344b052d4f61cca910f7d26ad02d283f280014eeca0d1cc729e6822a_pre-append.sh",
+            "backend": "sbx4m73",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 25
+        },
+        "260913-r6t31ahk2z-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "persistence"
+            ],
+            "score": 7,
+            "target": "be0fe6a1344b052d4f61cca910f7d26ad02d283f280014eeca0d1cc729e6822a_pre-append.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 14
+        },
+        "260913-r6t31ahk2z-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "execution",
+                "persistence",
+                "privilege_escalation"
+            ],
+            "score": 7,
+            "target": "be0fe6a1344b052d4f61cca910f7d26ad02d283f280014eeca0d1cc729e6822a_pre-append.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 15
+        },
+        "260913-r6t31ahk2z-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "execution",
+                "persistence",
+                "privilege_escalation"
+            ],
+            "score": 8,
+            "target": "be0fe6a1344b052d4f61cca910f7d26ad02d283f280014eeca0d1cc729e6822a_pre-append.sh",
+            "backend": "sbx4m73",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 21
+        },
+        "260913-r6t31ahk2z-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

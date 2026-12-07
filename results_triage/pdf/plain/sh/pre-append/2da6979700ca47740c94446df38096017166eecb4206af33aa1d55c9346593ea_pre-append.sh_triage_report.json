@@ -1,0 +1,66 @@
+{
+    "sample": "260913-r7hrcshk4s",
+    "status": "reported",
+    "custom": "frontend:432bcc8d-942e-41d8-884c-269a2ef54c62",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_pre-append.sh",
+    "created": "2026-09-13T14:49:57Z",
+    "completed": "2026-09-13T17:29:38Z",
+    "score": 3,
+    "sha256": "c8fa5658f6d05c1a5ea528acef0720c82991f42d42c78393f1b9cd8500ede285",
+    "tasks": {
+        "260913-r7hrcshk4s-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "score": 3,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_pre-append.sh",
+            "backend": "sbx4m60",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 1
+        },
+        "260913-r7hrcshk4s-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "score": 3,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_pre-append.sh",
+            "backend": "sbx4m73",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 1
+        },
+        "260913-r7hrcshk4s-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "score": 3,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_pre-append.sh",
+            "backend": "sbx4m72",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 1
+        },
+        "260913-r7hrcshk4s-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "score": 3,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_pre-append.sh",
+            "backend": "sbx4m72",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 1
+        },
+        "260913-r7hrcshk4s-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

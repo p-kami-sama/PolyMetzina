@@ -1,0 +1,22 @@
+{
+    "sample": "260914-mytp2sydmc",
+    "status": "reported",
+    "custom": "frontend:cab4060d-7ad2-419d-bdbf-e44d8124a781",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "72ccec2734d6dfc44ae0937c1fbefea6b7b41027f5e5184e843bb8b6e6e3970f_pre-append.php",
+    "created": "2026-09-14T10:52:49Z",
+    "completed": "2026-09-14T10:52:49Z",
+    "score": 1,
+    "sha256": "33f2587e752d23d60c153509f46b86c4b4ee817718398f85b497d7f2bd273475",
+    "tasks": {
+        "260914-mytp2sydmc-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

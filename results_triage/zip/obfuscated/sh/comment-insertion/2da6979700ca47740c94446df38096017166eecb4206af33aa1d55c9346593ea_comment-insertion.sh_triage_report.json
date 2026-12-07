@@ -1,0 +1,78 @@
+{
+    "sample": "260913-wgedgattfs",
+    "status": "reported",
+    "custom": "frontend:f4a62cfb-c9bc-40fb-a67a-6287c7335593",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_comment-insertion.sh",
+    "created": "2026-09-13T17:53:16Z",
+    "completed": "2026-09-13T20:11:43Z",
+    "score": 7,
+    "sha256": "8c807d2f90bab841911a43939a4cfba5d3a2f369fdc1d39d8710214922b5c819",
+    "tasks": {
+        "260913-wgedgattfs-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion"
+            ],
+            "score": 7,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_comment-insertion.sh",
+            "backend": "sbx4m73",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 3
+        },
+        "260913-wgedgattfs-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion"
+            ],
+            "score": 7,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_comment-insertion.sh",
+            "backend": "sbx4m73",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 3
+        },
+        "260913-wgedgattfs-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion"
+            ],
+            "score": 7,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_comment-insertion.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 3
+        },
+        "260913-wgedgattfs-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion"
+            ],
+            "score": 7,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_comment-insertion.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 3
+        },
+        "260913-wgedgattfs-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

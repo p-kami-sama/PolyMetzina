@@ -1,0 +1,66 @@
+{
+    "sample": "260913-r7wyzshk4w",
+    "status": "reported",
+    "custom": "frontend:5a517abe-5d7f-4c81-946d-bc3c8603b0e6",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "afd4beb3efb2aac7e0f40c5c8544193fb2e2463f1beca8c3db6ac213d507b3e0_pre-append.sh",
+    "created": "2026-09-13T14:50:37Z",
+    "completed": "2026-09-13T17:27:22Z",
+    "score": 1,
+    "sha256": "2513f510a13a4a8b7e0e0d566a0947abc25c19b4ef0a37f1b364e67efac42ce1",
+    "tasks": {
+        "260913-r7wyzshk4w-behavioral1": {
+            "kind": "behavioral",
+            "status": "failed",
+            "score": 1,
+            "target": "afd4beb3efb2aac7e0f40c5c8544193fb2e2463f1beca8c3db6ac213d507b3e0_pre-append.sh",
+            "backend": "sbx4m73",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "failure": "Payload did not run: elf interpreter '/system/bin/sh' not found\n",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150
+        },
+        "260913-r7wyzshk4w-behavioral2": {
+            "kind": "behavioral",
+            "status": "failed",
+            "score": 1,
+            "target": "afd4beb3efb2aac7e0f40c5c8544193fb2e2463f1beca8c3db6ac213d507b3e0_pre-append.sh",
+            "backend": "sbx4m73",
+            "resource": "debian9-armhf-20260513-en",
+            "failure": "Payload did not run: elf interpreter '/system/bin/sh' not found\n",
+            "os": "debian-9-armhf",
+            "timeout": 150
+        },
+        "260913-r7wyzshk4w-behavioral3": {
+            "kind": "behavioral",
+            "status": "failed",
+            "score": 1,
+            "target": "afd4beb3efb2aac7e0f40c5c8544193fb2e2463f1beca8c3db6ac213d507b3e0_pre-append.sh",
+            "backend": "sbx4m72",
+            "resource": "debian9-mipsbe-20260513-en",
+            "failure": "Payload did not run: elf interpreter '/system/bin/sh' not found\n",
+            "os": "debian-9-mips",
+            "timeout": 150
+        },
+        "260913-r7wyzshk4w-behavioral4": {
+            "kind": "behavioral",
+            "status": "failed",
+            "score": 1,
+            "target": "afd4beb3efb2aac7e0f40c5c8544193fb2e2463f1beca8c3db6ac213d507b3e0_pre-append.sh",
+            "backend": "sbx4m73",
+            "resource": "debian9-mipsel-20260513-en",
+            "failure": "Payload did not run: elf interpreter '/system/bin/sh' not found\n",
+            "os": "debian-9-mipsel",
+            "timeout": 150
+        },
+        "260913-r7wyzshk4w-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

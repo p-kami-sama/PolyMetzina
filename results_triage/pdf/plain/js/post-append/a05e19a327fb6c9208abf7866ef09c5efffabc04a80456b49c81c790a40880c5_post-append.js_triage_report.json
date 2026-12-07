@@ -1,0 +1,62 @@
+{
+    "sample": "260913-rnw5mszwbx",
+    "status": "reported",
+    "custom": "frontend:6c79860e-3140-40a6-bf48-a2c16dbf269e",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "a05e19a327fb6c9208abf7866ef09c5efffabc04a80456b49c81c790a40880c5_post-append.js",
+    "created": "2026-09-13T14:20:55Z",
+    "completed": "2026-09-13T17:09:08Z",
+    "score": 10,
+    "sha256": "f26d0c5b188e5c42ea71d700d1f38fc1c0997944e614d535dba4d31133603a9f",
+    "tasks": {
+        "260913-rnw5mszwbx-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "execution",
+                "family:strrat",
+                "persistence",
+                "privilege_escalation",
+                "ransomware",
+                "stealer",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "a05e19a327fb6c9208abf7866ef09c5efffabc04a80456b49c81c790a40880c5_post-append.js",
+            "backend": "sbx4m72",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 11
+        },
+        "260913-rnw5mszwbx-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "execution",
+                "family:strrat",
+                "persistence",
+                "privilege_escalation",
+                "ransomware",
+                "stealer",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "a05e19a327fb6c9208abf7866ef09c5efffabc04a80456b49c81c790a40880c5_post-append.js",
+            "backend": "sbx4m175",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 10
+        },
+        "260913-rnw5mszwbx-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

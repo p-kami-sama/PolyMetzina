@@ -1,0 +1,83 @@
+{
+    "sample": "260913-vgn28sap9s",
+    "status": "reported",
+    "custom": "frontend:29184fed-c375-45fc-8329-3e003ab6b631",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "1b52d27482ab140ea372e8ce644585013d1b9c5618b1d7880c164549eb15f18c_post-append.sh",
+    "created": "2026-09-13T16:57:49Z",
+    "completed": "2026-09-13T19:33:49Z",
+    "score": 6,
+    "sha256": "f26c8a2cbf1add6eb97ba9b147a1054ec886d22bf401fda86724f1f809bca62a",
+    "tasks": {
+        "260913-vgn28sap9s-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "credential_access",
+                "discovery"
+            ],
+            "score": 6,
+            "target": "1b52d27482ab140ea372e8ce644585013d1b9c5618b1d7880c164549eb15f18c_post-append.sh",
+            "backend": "sbx4m73",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 6
+        },
+        "260913-vgn28sap9s-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "antivm",
+                "credential_access",
+                "discovery"
+            ],
+            "score": 6,
+            "target": "1b52d27482ab140ea372e8ce644585013d1b9c5618b1d7880c164549eb15f18c_post-append.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 7
+        },
+        "260913-vgn28sap9s-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "credential_access",
+                "discovery"
+            ],
+            "score": 6,
+            "target": "1b52d27482ab140ea372e8ce644585013d1b9c5618b1d7880c164549eb15f18c_post-append.sh",
+            "backend": "sbx4m73",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 6
+        },
+        "260913-vgn28sap9s-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "credential_access",
+                "discovery"
+            ],
+            "score": 6,
+            "target": "1b52d27482ab140ea372e8ce644585013d1b9c5618b1d7880c164549eb15f18c_post-append.sh",
+            "backend": "sbx4m72",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 6
+        },
+        "260913-vgn28sap9s-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

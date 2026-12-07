@@ -1,0 +1,64 @@
+{
+    "sample": "260913-rskbmsgq5x",
+    "status": "reported",
+    "custom": "frontend:30a4be4d-4eed-4a6f-b930-2bfbc204ba43",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "c1bba56272310ef2b72d468b811c85cca4b0df44107308c4cb6d2f041ae4734e_pre-append.js",
+    "created": "2026-09-13T14:27:19Z",
+    "completed": "2026-09-13T17:12:12Z",
+    "score": 10,
+    "sha256": "1e2b4afcf60882d7c8818552b5f885d2f1f21a871aa212afbe5b27129bc7076c",
+    "tasks": {
+        "260913-rskbmsgq5x-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "execution",
+                "family:xworm",
+                "persistence",
+                "privilege_escalation",
+                "rat",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "c1bba56272310ef2b72d468b811c85cca4b0df44107308c4cb6d2f041ae4734e_pre-append.js",
+            "backend": "sbx4m75",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 14
+        },
+        "260913-rskbmsgq5x-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "execution",
+                "family:xworm",
+                "persistence",
+                "privilege_escalation",
+                "rat",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "c1bba56272310ef2b72d468b811c85cca4b0df44107308c4cb6d2f041ae4734e_pre-append.js",
+            "backend": "sbx4m175",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 13
+        },
+        "260913-rskbmsgq5x-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

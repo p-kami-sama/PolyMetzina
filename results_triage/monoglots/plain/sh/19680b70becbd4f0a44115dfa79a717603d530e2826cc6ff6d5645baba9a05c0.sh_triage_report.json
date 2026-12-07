@@ -1,0 +1,66 @@
+{
+    "sample": "260913-wswrwstwez",
+    "status": "reported",
+    "custom": "frontend:652c9dab-3e61-4406-a236-250657b9a2e2",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "19680b70becbd4f0a44115dfa79a717603d530e2826cc6ff6d5645baba9a05c0.sh",
+    "created": "2026-09-13T18:11:35Z",
+    "completed": "2026-09-13T20:14:01Z",
+    "score": 1,
+    "sha256": "19680b70becbd4f0a44115dfa79a717603d530e2826cc6ff6d5645baba9a05c0",
+    "tasks": {
+        "260913-wswrwstwez-behavioral1": {
+            "kind": "behavioral",
+            "status": "failed",
+            "score": 1,
+            "target": "19680b70becbd4f0a44115dfa79a717603d530e2826cc6ff6d5645baba9a05c0.sh",
+            "backend": "sbx4m72",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "failure": "Payload did not run: elf interpreter '/bin/zsh' not found\n",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150
+        },
+        "260913-wswrwstwez-behavioral2": {
+            "kind": "behavioral",
+            "status": "failed",
+            "score": 1,
+            "target": "19680b70becbd4f0a44115dfa79a717603d530e2826cc6ff6d5645baba9a05c0.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-armhf-20260513-en",
+            "failure": "Payload did not run: elf interpreter '/bin/zsh' not found\n",
+            "os": "debian-9-armhf",
+            "timeout": 150
+        },
+        "260913-wswrwstwez-behavioral3": {
+            "kind": "behavioral",
+            "status": "failed",
+            "score": 1,
+            "target": "19680b70becbd4f0a44115dfa79a717603d530e2826cc6ff6d5645baba9a05c0.sh",
+            "backend": "sbx4m73",
+            "resource": "debian9-mipsbe-20260513-en",
+            "failure": "Payload did not run: elf interpreter '/bin/zsh' not found\n",
+            "os": "debian-9-mips",
+            "timeout": 150
+        },
+        "260913-wswrwstwez-behavioral4": {
+            "kind": "behavioral",
+            "status": "failed",
+            "score": 1,
+            "target": "19680b70becbd4f0a44115dfa79a717603d530e2826cc6ff6d5645baba9a05c0.sh",
+            "backend": "sbx4m73",
+            "resource": "debian9-mipsel-20260513-en",
+            "failure": "Payload did not run: elf interpreter '/bin/zsh' not found\n",
+            "os": "debian-9-mipsel",
+            "timeout": 150
+        },
+        "260913-wswrwstwez-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

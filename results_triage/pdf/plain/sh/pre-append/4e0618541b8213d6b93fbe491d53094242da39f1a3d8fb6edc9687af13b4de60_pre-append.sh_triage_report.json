@@ -1,0 +1,66 @@
+{
+    "sample": "260913-r62svayapb",
+    "status": "reported",
+    "custom": "frontend:ae2b605a-9a44-43da-b89d-6be74f7d12d8",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "4e0618541b8213d6b93fbe491d53094242da39f1a3d8fb6edc9687af13b4de60_pre-append.sh",
+    "created": "2026-09-13T14:49:08Z",
+    "completed": "2026-09-13T17:25:49Z",
+    "score": 1,
+    "sha256": "016467dfec8e78bdf8dc3a812ea319ea5091b36300cb5349d4159695eb45fa50",
+    "tasks": {
+        "260913-r62svayapb-behavioral1": {
+            "kind": "behavioral",
+            "status": "failed",
+            "score": 1,
+            "target": "4e0618541b8213d6b93fbe491d53094242da39f1a3d8fb6edc9687af13b4de60_pre-append.sh",
+            "backend": "sbx4m60",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "failure": "Payload did not run: elf interpreter '/bin/sh\\r' not found\n",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150
+        },
+        "260913-r62svayapb-behavioral2": {
+            "kind": "behavioral",
+            "status": "failed",
+            "score": 1,
+            "target": "4e0618541b8213d6b93fbe491d53094242da39f1a3d8fb6edc9687af13b4de60_pre-append.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-armhf-20260513-en",
+            "failure": "Payload did not run: elf interpreter '/bin/sh\\r' not found\n",
+            "os": "debian-9-armhf",
+            "timeout": 150
+        },
+        "260913-r62svayapb-behavioral3": {
+            "kind": "behavioral",
+            "status": "failed",
+            "score": 1,
+            "target": "4e0618541b8213d6b93fbe491d53094242da39f1a3d8fb6edc9687af13b4de60_pre-append.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-mipsbe-20260513-en",
+            "failure": "Payload did not run: elf interpreter '/bin/sh\\r' not found\n",
+            "os": "debian-9-mips",
+            "timeout": 150
+        },
+        "260913-r62svayapb-behavioral4": {
+            "kind": "behavioral",
+            "status": "failed",
+            "score": 1,
+            "target": "4e0618541b8213d6b93fbe491d53094242da39f1a3d8fb6edc9687af13b4de60_pre-append.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-mipsel-20260513-en",
+            "failure": "Payload did not run: elf interpreter '/bin/sh\\r' not found\n",
+            "os": "debian-9-mipsel",
+            "timeout": 150
+        },
+        "260913-r62svayapb-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

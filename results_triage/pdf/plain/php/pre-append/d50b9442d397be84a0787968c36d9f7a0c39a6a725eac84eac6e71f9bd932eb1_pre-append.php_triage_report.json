@@ -1,0 +1,58 @@
+{
+    "sample": "260913-shzh9a1vas",
+    "status": "reported",
+    "custom": "frontend:fc188652-31df-44ca-903c-1b5dfed99658",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "d50b9442d397be84a0787968c36d9f7a0c39a6a725eac84eac6e71f9bd932eb1_pre-append.php",
+    "created": "2026-09-13T15:08:14Z",
+    "completed": "2026-09-13T17:45:36Z",
+    "score": 5,
+    "sha256": "a35632a7c63d02062163d57bf7b340a24ffd73bb0edcc9d8b0fa03b579245e93",
+    "tasks": {
+        "260913-shzh9a1vas-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "adware",
+                "discovery",
+                "spyware"
+            ],
+            "score": 3,
+            "target": "d50b9442d397be84a0787968c36d9f7a0c39a6a725eac84eac6e71f9bd932eb1_pre-append.pdf",
+            "backend": "sbx4m74",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 6
+        },
+        "260913-shzh9a1vas-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "adware",
+                "discovery",
+                "spyware"
+            ],
+            "score": 3,
+            "target": "d50b9442d397be84a0787968c36d9f7a0c39a6a725eac84eac6e71f9bd932eb1_pre-append.pdf",
+            "backend": "sbx4m173",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 5
+        },
+        "260913-shzh9a1vas-static1": {
+            "kind": "static",
+            "status": "reported",
+            "tags": [
+                "pdf"
+            ],
+            "score": 5,
+            "sigs": 1
+        }
+    }
+}

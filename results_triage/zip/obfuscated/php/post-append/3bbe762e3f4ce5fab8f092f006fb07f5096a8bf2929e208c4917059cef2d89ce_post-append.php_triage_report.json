@@ -1,0 +1,22 @@
+{
+    "sample": "260914-ndyzpsbq61",
+    "status": "reported",
+    "custom": "frontend:87b3f1a4-5da8-4d5b-8253-0176e06be4e8",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "3bbe762e3f4ce5fab8f092f006fb07f5096a8bf2929e208c4917059cef2d89ce_post-append.php",
+    "created": "2026-09-14T11:17:31Z",
+    "completed": "2026-09-14T11:17:31Z",
+    "score": 1,
+    "sha256": "fb993afdd18b06fcb990e076abafba4eafe0c8d896c646e4de1f255355e1d192",
+    "tasks": {
+        "260914-ndyzpsbq61-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

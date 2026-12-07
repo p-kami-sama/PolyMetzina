@@ -1,0 +1,64 @@
+{
+    "sample": "260913-wy7fksbq9v",
+    "status": "reported",
+    "custom": "frontend:431b804b-bf4e-4049-b150-0000bad4b9b6",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "c1bba56272310ef2b72d468b811c85cca4b0df44107308c4cb6d2f041ae4734e.js",
+    "created": "2026-09-13T18:20:51Z",
+    "completed": "2026-09-13T20:03:47Z",
+    "score": 10,
+    "sha256": "c1bba56272310ef2b72d468b811c85cca4b0df44107308c4cb6d2f041ae4734e",
+    "tasks": {
+        "260913-wy7fksbq9v-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "execution",
+                "family:xworm",
+                "persistence",
+                "privilege_escalation",
+                "rat",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "c1bba56272310ef2b72d468b811c85cca4b0df44107308c4cb6d2f041ae4734e.js",
+            "backend": "sbx4m65",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 14
+        },
+        "260913-wy7fksbq9v-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "execution",
+                "family:xworm",
+                "persistence",
+                "privilege_escalation",
+                "rat",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "c1bba56272310ef2b72d468b811c85cca4b0df44107308c4cb6d2f041ae4734e.js",
+            "backend": "sbx4m175",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 13
+        },
+        "260913-wy7fksbq9v-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

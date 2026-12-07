@@ -1,0 +1,22 @@
+{
+    "sample": "260913-pcc7aayvax",
+    "status": "reported",
+    "custom": "frontend:f46f7014-8311-4719-a33c-5ee28c8b23a0",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "119e65a3d183698d071d5cfb38f991327f25bb489461dcc1e2cacc2ef402655c_post-append.php",
+    "created": "2026-09-13T12:10:40Z",
+    "completed": "2026-09-13T12:10:40Z",
+    "score": 1,
+    "sha256": "738231f7c05545feff09c43eb0cd4e5d416bf227a9ac834d9318e938dfc41c71",
+    "tasks": {
+        "260913-pcc7aayvax-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

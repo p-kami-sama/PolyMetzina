@@ -1,0 +1,64 @@
+{
+    "sample": "260913-rg3c3sgn3x",
+    "status": "reported",
+    "custom": "frontend:6e2e28e6-7dbd-4d85-bf4c-57e5b04ccd9e",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "c1bba56272310ef2b72d468b811c85cca4b0df44107308c4cb6d2f041ae4734e_offset-manipulation.js",
+    "created": "2026-09-13T14:10:43Z",
+    "completed": "2026-09-13T17:04:13Z",
+    "score": 10,
+    "sha256": "52aa230c6612c1290a59aa92b90593e2e1302eb800ef9a34f01e5de38c16d919",
+    "tasks": {
+        "260913-rg3c3sgn3x-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "execution",
+                "family:xworm",
+                "persistence",
+                "privilege_escalation",
+                "rat",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "c1bba56272310ef2b72d468b811c85cca4b0df44107308c4cb6d2f041ae4734e_offset-manipulation.js",
+            "backend": "sbx4m75",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 14
+        },
+        "260913-rg3c3sgn3x-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "execution",
+                "family:xworm",
+                "persistence",
+                "privilege_escalation",
+                "rat",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "c1bba56272310ef2b72d468b811c85cca4b0df44107308c4cb6d2f041ae4734e_offset-manipulation.js",
+            "backend": "sbx4m173",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 13
+        },
+        "260913-rg3c3sgn3x-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

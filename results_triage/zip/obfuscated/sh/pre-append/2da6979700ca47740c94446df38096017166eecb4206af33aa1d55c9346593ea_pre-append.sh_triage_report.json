@@ -1,0 +1,78 @@
+{
+    "sample": "260913-waxlga1bkh",
+    "status": "reported",
+    "custom": "frontend:0974529f-5575-4402-9022-9e7ba0cdda38",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_pre-append.sh",
+    "created": "2026-09-13T17:43:40Z",
+    "completed": "2026-09-13T20:04:48Z",
+    "score": 7,
+    "sha256": "21728bc1fb758380adfc6e8c4b69cc01db5e44183730730401a14b01bfe1c322",
+    "tasks": {
+        "260913-waxlga1bkh-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion"
+            ],
+            "score": 7,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_pre-append.sh",
+            "backend": "sbx4m73",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 3
+        },
+        "260913-waxlga1bkh-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion"
+            ],
+            "score": 7,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_pre-append.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 3
+        },
+        "260913-waxlga1bkh-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion"
+            ],
+            "score": 7,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_pre-append.sh",
+            "backend": "sbx4m73",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 3
+        },
+        "260913-waxlga1bkh-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion"
+            ],
+            "score": 7,
+            "target": "2da6979700ca47740c94446df38096017166eecb4206af33aa1d55c9346593ea_pre-append.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 3
+        },
+        "260913-waxlga1bkh-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

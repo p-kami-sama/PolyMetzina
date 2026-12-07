@@ -1,0 +1,62 @@
+{
+    "sample": "260913-rlf1mszvgy",
+    "status": "reported",
+    "custom": "frontend:f25864c4-18c4-46aa-8c91-3c02c56c4b30",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "a05e19a327fb6c9208abf7866ef09c5efffabc04a80456b49c81c790a40880c5_offset-manipulation.js",
+    "created": "2026-09-13T14:16:39Z",
+    "completed": "2026-09-13T17:07:45Z",
+    "score": 10,
+    "sha256": "1ac0a65dc2a40136f522d303037c4f7343a938ec390bc8849f0ba3b1b57ae3e8",
+    "tasks": {
+        "260913-rlf1mszvgy-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "execution",
+                "family:strrat",
+                "persistence",
+                "privilege_escalation",
+                "ransomware",
+                "stealer",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "a05e19a327fb6c9208abf7866ef09c5efffabc04a80456b49c81c790a40880c5_offset-manipulation.js",
+            "backend": "sbx4m65",
+            "resource": "win10v2004-20260911-en",
+            "os": "windows10-2004-x64",
+            "timeout": 150,
+            "sigs": 11
+        },
+        "260913-rlf1mszvgy-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "execution",
+                "family:strrat",
+                "persistence",
+                "privilege_escalation",
+                "ransomware",
+                "stealer",
+                "trojan"
+            ],
+            "score": 10,
+            "target": "a05e19a327fb6c9208abf7866ef09c5efffabc04a80456b49c81c790a40880c5_offset-manipulation.js",
+            "backend": "sbx4m183",
+            "resource": "win11ltsc2024-20260911-en",
+            "os": "windows11-ltsc_2024-x64",
+            "timeout": 150,
+            "sigs": 10
+        },
+        "260913-rlf1mszvgy-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

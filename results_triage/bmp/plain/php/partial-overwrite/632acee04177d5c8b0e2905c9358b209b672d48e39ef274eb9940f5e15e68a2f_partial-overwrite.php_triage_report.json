@@ -1,0 +1,22 @@
+{
+    "sample": "260913-pk2jvaxaka",
+    "status": "reported",
+    "custom": "frontend:56072b8e-7f84-4c34-89d0-576f6b51db48",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "632acee04177d5c8b0e2905c9358b209b672d48e39ef274eb9940f5e15e68a2f_partial-overwrite.php",
+    "created": "2026-09-13T12:24:04Z",
+    "completed": "2026-09-13T12:24:04Z",
+    "score": 1,
+    "sha256": "e8f7948f6ff43fb127f5302a98e478ff1bcb97bebe280ca3731760c72a6fe26f",
+    "tasks": {
+        "260913-pk2jvaxaka-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "sample": "260914-ntfs3ayhrd",
+    "status": "reported",
+    "custom": "frontend:190d7669-008c-439a-90b7-81541aff03a0",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "3bbe762e3f4ce5fab8f092f006fb07f5096a8bf2929e208c4917059cef2d89ce_comment-insertion.php",
+    "created": "2026-09-14T11:41:06Z",
+    "completed": "2026-09-14T11:41:06Z",
+    "score": 1,
+    "sha256": "23cd1b09ed1869ce1b7247f768f3221e00bab89e859d5bd6234ec8ea5417fb9c",
+    "tasks": {
+        "260914-ntfs3ayhrd-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

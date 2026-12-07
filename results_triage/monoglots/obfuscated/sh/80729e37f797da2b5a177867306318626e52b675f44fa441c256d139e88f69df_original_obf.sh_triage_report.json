@@ -1,0 +1,95 @@
+{
+    "sample": "260913-xa3m6asarh",
+    "status": "reported",
+    "custom": "frontend:8ed442dd-84a4-4f98-83e5-9bc7c319c6db",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_original_obf.sh",
+    "created": "2026-09-13T18:39:52Z",
+    "completed": "2026-09-13T20:25:12Z",
+    "score": 8,
+    "sha256": "698fd10c9762b4cf7c984ceab28687efe8ced855970c8342848fbe7a06a88c12",
+    "tasks": {
+        "260913-xa3m6asarh-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "backdoor",
+                "defense_evasion",
+                "discovery",
+                "hacktool",
+                "persistence",
+                "privilege_escalation",
+                "proxy",
+                "tunnel"
+            ],
+            "score": 8,
+            "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_original_obf.sh",
+            "backend": "sbx4m60",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 10
+        },
+        "260913-xa3m6asarh-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "antivm",
+                "backdoor",
+                "defense_evasion",
+                "discovery",
+                "hacktool",
+                "persistence",
+                "privilege_escalation",
+                "proxy",
+                "tunnel"
+            ],
+            "score": 8,
+            "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_original_obf.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 11
+        },
+        "260913-xa3m6asarh-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_original_obf.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 7
+        },
+        "260913-xa3m6asarh-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_original_obf.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 7
+        },
+        "260913-xa3m6asarh-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "sample": "260914-nscp1sxvcz",
+    "status": "reported",
+    "custom": "frontend:8068d453-9101-485c-9603-108b2928160b",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "e3fb920aa70c7ad5c67b4d9b8e60954f5e0c1a07c0eba09505816b966f4d1a3c_comment-insertion.php",
+    "created": "2026-09-14T11:39:11Z",
+    "completed": "2026-09-14T11:39:11Z",
+    "score": 1,
+    "sha256": "7504e720cab8524f590a47ebfcc7e1c87cc7335c3d89239ea6cdca6dcb878e87",
+    "tasks": {
+        "260914-nscp1sxvcz-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

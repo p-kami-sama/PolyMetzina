@@ -1,0 +1,91 @@
+{
+    "sample": "260913-tjytsa11cw",
+    "status": "reported",
+    "custom": "frontend:ca8d6286-f565-44b9-b19d-f481536b32bb",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_pre-append.sh",
+    "created": "2026-09-13T16:05:52Z",
+    "completed": "2026-09-13T18:47:59Z",
+    "score": 8,
+    "sha256": "70bc0fc52f7876611a3e65b241d2c9436dd31bc1b6f8323d10a4094a8aa98ef8",
+    "tasks": {
+        "260913-tjytsa11cw-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery",
+                "persistence",
+                "privilege_escalation"
+            ],
+            "score": 7,
+            "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_pre-append.sh",
+            "backend": "sbx4m60",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 8
+        },
+        "260913-tjytsa11cw-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "antivm",
+                "backdoor",
+                "defense_evasion",
+                "discovery",
+                "hacktool",
+                "persistence",
+                "privilege_escalation",
+                "proxy",
+                "tunnel"
+            ],
+            "score": 8,
+            "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_pre-append.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 11
+        },
+        "260913-tjytsa11cw-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_pre-append.sh",
+            "backend": "sbx4m72",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 7
+        },
+        "260913-tjytsa11cw-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "80729e37f797da2b5a177867306318626e52b675f44fa441c256d139e88f69df_pre-append.sh",
+            "backend": "sbx4m72",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 7
+        },
+        "260913-tjytsa11cw-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

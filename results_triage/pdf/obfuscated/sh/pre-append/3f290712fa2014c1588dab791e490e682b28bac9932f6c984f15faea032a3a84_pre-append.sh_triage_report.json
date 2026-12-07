@@ -1,0 +1,83 @@
+{
+    "sample": "260913-tgeccsaj5v",
+    "status": "reported",
+    "custom": "frontend:0c23f3a8-c15f-466b-b2c7-c9f29e436a6f",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "3f290712fa2014c1588dab791e490e682b28bac9932f6c984f15faea032a3a84_pre-append.sh",
+    "created": "2026-09-13T16:01:25Z",
+    "completed": "2026-09-13T18:42:33Z",
+    "score": 7,
+    "sha256": "88f458403dc697672e993f601c97d2d9f91e67bd2c1416ed00b8c6139cef9dd4",
+    "tasks": {
+        "260913-tgeccsaj5v-behavioral1": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "3f290712fa2014c1588dab791e490e682b28bac9932f6c984f15faea032a3a84_pre-append.sh",
+            "backend": "sbx4m73",
+            "resource": "ubuntu1804-amd64-20260513-en",
+            "os": "ubuntu-18.04-amd64",
+            "timeout": 150,
+            "sigs": 4
+        },
+        "260913-tgeccsaj5v-behavioral2": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "antivm",
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "3f290712fa2014c1588dab791e490e682b28bac9932f6c984f15faea032a3a84_pre-append.sh",
+            "backend": "sbx4m60",
+            "resource": "debian9-armhf-20260513-en",
+            "os": "debian-9-armhf",
+            "timeout": 150,
+            "sigs": 5
+        },
+        "260913-tgeccsaj5v-behavioral3": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "3f290712fa2014c1588dab791e490e682b28bac9932f6c984f15faea032a3a84_pre-append.sh",
+            "backend": "sbx4m72",
+            "resource": "debian9-mipsbe-20260513-en",
+            "os": "debian-9-mips",
+            "timeout": 150,
+            "sigs": 4
+        },
+        "260913-tgeccsaj5v-behavioral4": {
+            "kind": "behavioral",
+            "status": "reported",
+            "tags": [
+                "defense_evasion",
+                "discovery"
+            ],
+            "score": 7,
+            "target": "3f290712fa2014c1588dab791e490e682b28bac9932f6c984f15faea032a3a84_pre-append.sh",
+            "backend": "sbx4m61",
+            "resource": "debian9-mipsel-20260513-en",
+            "os": "debian-9-mipsel",
+            "timeout": 150,
+            "sigs": 4
+        },
+        "260913-tgeccsaj5v-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

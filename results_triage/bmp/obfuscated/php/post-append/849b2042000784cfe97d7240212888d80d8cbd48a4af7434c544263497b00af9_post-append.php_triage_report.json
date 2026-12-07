@@ -1,0 +1,22 @@
+{
+    "sample": "260913-q2lemay1av",
+    "status": "reported",
+    "custom": "frontend:3c2d191f-3ec8-40fa-8d1f-3b3a77f6ecbe",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "849b2042000784cfe97d7240212888d80d8cbd48a4af7434c544263497b00af9_post-append.php",
+    "created": "2026-09-13T13:45:26Z",
+    "completed": "2026-09-13T13:45:27Z",
+    "score": 1,
+    "sha256": "898bfc8a8d0335bd8976489590031c950d4584ab9d025e5683851b761cc6d377",
+    "tasks": {
+        "260913-q2lemay1av-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

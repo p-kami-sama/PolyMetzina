@@ -1,0 +1,22 @@
+{
+    "sample": "260914-mtsl7awxhz",
+    "status": "reported",
+    "custom": "frontend:a5fd3097-f351-4856-bf99-7bf27c5c719f",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "796e47d17d4a68d8d60c95e029ed146b3bd1c4339e4c99396233f6a491308ba2_post-append.php",
+    "created": "2026-09-14T10:45:46Z",
+    "completed": "2026-09-14T10:45:46Z",
+    "score": 1,
+    "sha256": "8da84d82c61710185bbafc9a4a0ccd56fb191a838f303203f1ebbd233eb767d6",
+    "tasks": {
+        "260914-mtsl7awxhz-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

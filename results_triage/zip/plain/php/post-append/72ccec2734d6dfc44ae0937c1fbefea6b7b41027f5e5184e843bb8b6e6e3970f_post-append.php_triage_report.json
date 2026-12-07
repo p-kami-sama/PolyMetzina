@@ -1,0 +1,22 @@
+{
+    "sample": "260914-msmpjsycla",
+    "status": "reported",
+    "custom": "frontend:92125633-38f2-4357-b74a-c62821629adb",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "72ccec2734d6dfc44ae0937c1fbefea6b7b41027f5e5184e843bb8b6e6e3970f_post-append.php",
+    "created": "2026-09-14T10:43:45Z",
+    "completed": "2026-09-14T10:43:45Z",
+    "score": 1,
+    "sha256": "923f2b5a8231b90c4c866a8c4007c6ea6fe8fbc83871a788711808e9933c2717",
+    "tasks": {
+        "260914-msmpjsycla-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}

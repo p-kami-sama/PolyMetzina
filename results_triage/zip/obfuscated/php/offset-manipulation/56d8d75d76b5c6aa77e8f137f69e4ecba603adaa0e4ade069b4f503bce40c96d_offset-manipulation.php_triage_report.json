@@ -1,0 +1,22 @@
+{
+    "sample": "260914-ncs23abq5t",
+    "status": "reported",
+    "custom": "frontend:668c5ccd-093f-47d4-a51d-0a7c8aabb8b3",
+    "owner": "fe-hpt-04168b48dafbce6b7.recfut.net",
+    "org_id": "7d6b1a28-20a8-42d8-9845-1fcd67f5ccbd",
+    "meta": {
+        "channel": "public"
+    },
+    "target": "56d8d75d76b5c6aa77e8f137f69e4ecba603adaa0e4ade069b4f503bce40c96d_offset-manipulation.php",
+    "created": "2026-09-14T11:15:30Z",
+    "completed": "2026-09-14T11:15:30Z",
+    "score": 1,
+    "sha256": "5776d751769cb62375e67e9e838bf128b1f3f760d654b2848726f25f0bed0517",
+    "tasks": {
+        "260914-ncs23abq5t-static1": {
+            "kind": "static",
+            "status": "reported",
+            "score": 1
+        }
+    }
+}
