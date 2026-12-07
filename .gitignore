@@ -1,0 +1,9 @@
+node_modules/
+venv/
+.venv/
+__pycache__/
+automated_task_scripts/api_keys/
+automated_task_scripts/__pycache__
+*.log
+*.iso
+*.vmdk
