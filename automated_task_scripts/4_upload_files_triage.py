@@ -105,7 +105,7 @@ def process_triage_uploads(malware_dir, responses_dir, key_manager):
         result_target_folder.mkdir(parents=True, exist_ok=True)
         filename = sample_path.name
         
-        print(f"\n  [>] Subiendo '{rel_file_str}' a Triage...")
+        print(f"\n  [>] Uploading '{rel_file_str}' to Triage...")
         
         file_processed = False
         while not file_processed:

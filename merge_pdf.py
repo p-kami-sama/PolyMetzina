@@ -64,7 +64,10 @@ def format_parsing(pdf_file_path: str, payload_file_path: str, polyglot_type: st
         # Search for a suitable point between PDF objects
         with open(pdf_file_path, 'rb') as pdf_f:
             pdf_data = pdf_f.read()
-            matches = list(re.finditer(rb'\nendobj[\r]?\n', pdf_data))
+            #matches = list(re.finditer(rb'\nendobj[\r]?\n', pdf_data))
+            pattern = rb'(?<![a-zA-Z0-9])endobj(?![a-zA-Z0-9])'
+            matches = list(re.finditer(pattern, pdf_data))
+            # matches = list(re.finditer(rb'\nendobj\r?\n', pdf_data))
             return bool(matches)    # Return True if matches found
             
     else:
@@ -86,8 +89,9 @@ def structural_ensambling(pdf_file_path: str, payload_file_path: str, output_fil
     #  since we need to divide the PDF into two parts for the offset-manipulation method,
     #  and this division is based on the structure of the PDF itself (specifically, the positions of the objects in the PDF).
     elif polyglot_type == 'offset-manipulation':
-        matches = list(re.finditer(rb'\nendobj[\r]?\n', pdf_data))
-
+        #matches = list(re.finditer(rb'\nendobj[\r]?\n', pdf_data))
+        pattern = rb'(?<![a-zA-Z0-9])endobj(?![a-zA-Z0-9])'
+        matches = list(re.finditer(pattern, pdf_data))
 
         # Middle point between PDF objects for insertion
         insert_pos = matches[len(matches) // 2].end()
@@ -506,18 +510,46 @@ def active_manipulation(pdf_file_path: str, output_file_path: str, verbose: bool
         print("[*] Reconstructing table 'xref'...")
     
     # Find the start of the xref table and the trailer block
-    xref_start = polyglot_data.rfind(b'\nxref\n')
-    if xref_start == -1:
-        # Some PDFs don't have the preceding line break before 'xref', so we try to find 'xref\n' directly
-        xref_start = polyglot_data.rfind(b'xref\n')
-    else:
-        xref_start += 1 # Adjust the index so that it points exactly to the 'x'
+    # xref_start = polyglot_data.rfind(b'\nxref\n')
+    # if xref_start == -1:
+    #     # Some PDFs don't have the preceding line break before 'xref', so we try to find 'xref\n' directly
+    #     xref_start = polyglot_data.rfind(b'xref\n')
+    # else:
+    #     xref_start += 1 # Adjust the index so that it points exactly to the 'x'
 
-    trailer_pos = polyglot_data.rfind(b'trailer', xref_start)
+    # trailer_pos = polyglot_data.rfind(b'trailer', xref_start)
     
-    if xref_start == -1 or trailer_pos == -1:
-        print("[ERROR]: No classic 'xref' table or 'trailer' was detected. (Possible linearized PDF or with XRefStm)")
+    # if xref_start == -1 or trailer_pos == -1:
+    #     print(f"[ERROR]: No classic 'xref' table or 'trailer' was detected. (Possible linearized PDF or with XRefStm) {xref_start} {trailer_pos}")
+    #     return
+    # 4. Update the xref table in place
+    if verbose:
+        print("[*] Reconstructing table 'xref'...")
+
+    # Find the last classic xref table, supporting LF, CRLF and CR
+    xref_pattern = rb'(?m)(?:^|[\r\n])xref[ \t]*[\r\n]'
+    xref_matches = list(re.finditer(xref_pattern, polyglot_data))
+
+    if not xref_matches:
+        print("[ERROR]: No classic 'xref' table detected. Possible XRef stream.")
         return
+
+    xref_match = xref_matches[-1]
+    xref_start = xref_match.start()
+
+    # Find the corresponding trailer
+    trailer_pos = polyglot_data.find(b'trailer', xref_match.end())
+
+    if trailer_pos == -1:
+        print(
+            f"[ERROR]: No trailer found after xref table. "
+            f"xref_start={xref_start}"
+        )
+        return
+
+    if verbose:
+        print(f"[INFO]: XRef table found at offset {xref_start}.")
+        print(f"[INFO]: Trailer found at offset {trailer_pos}.")
 
     # Extract the exact block from the table
     xref_data = polyglot_data[xref_start:trailer_pos].splitlines(keepends=True)
@@ -725,6 +757,38 @@ def structural_validation(output_file_path: str, payload_extension: str, verbose
         return False
 
 
+
+def normalize_pdf(input_path: str, output_path: str, verbose: bool = False):
+    if not os.path.isfile(input_path):
+        print(f"[ERROR] File not found: {input_path}")
+        return False
+
+    try:
+        reader = pypdf.PdfReader(input_path, strict=False)
+
+        writer = pypdf.PdfWriter()
+        writer.clone_document_from_reader(reader)
+
+        with open(output_path, "wb") as output_file:
+            writer.write(output_file)
+
+        # Verify the generated PDF
+        check_reader = pypdf.PdfReader(output_path, strict=True)
+
+        if len(check_reader.pages) == 0:
+            print("[ERROR] Generated PDF contains no pages.")
+            return False
+
+        if verbose:
+            print("[INFO] PDF successfully normalized.")
+            print(f"[INFO] Pages: {len(check_reader.pages)}")
+
+        return True
+
+    except Exception as e:
+        print(f"[ERROR] PDF processing failed: {e}")
+        return False
+
 # Function to merge PDF and payload based on the specified polyglot type
 def merge_pdf(pdf_file_path: str, payload_file_path: str, output_file_path: str, polyglot_type: str, verbose: bool = False, obfuscate: bool = False):
     polyglot_type = polyglot_type.lower()
@@ -733,6 +797,11 @@ def merge_pdf(pdf_file_path: str, payload_file_path: str, output_file_path: str,
         raise ValueError(f"Invalid polyglot type. Must be one of {valid_polyglot_types}. Type {polyglot_type} not recognized.")
     
     correct_format = format_parsing(pdf_file_path, payload_file_path, polyglot_type, verbose)
+
+    normalize_pdf(pdf_file_path, output_file_path, verbose)
+
+    pdf_file_path = output_file_path  # Use the normalized PDF for further processing
+
     if not correct_format:
         print("[ERROR]: The PDF or payload file format is not correct for the specified polyglot type. Ensure the PDF is valid and the payload is a supported script type.")
         return

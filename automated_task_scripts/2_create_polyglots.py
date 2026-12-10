@@ -78,7 +78,7 @@ def generate_polyglots():
     output_base_dir = base_dir / "malware"
     
     if not poly_script.exists():
-        print(f"[-] Error: Script no encontrado -> {poly_script}")
+        print(f"[-] Error: Script not found -> {poly_script}")
         return
 
     csv_path = base_dir / "polyglot_generation_results.csv"
